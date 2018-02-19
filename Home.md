@@ -3,6 +3,6 @@
 This will get more filed up as we go
 
 # Links
-Help<br>
+<br>
 Game Description
 
